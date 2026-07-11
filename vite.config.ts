@@ -4,7 +4,7 @@ import { defineConfig } from "vite";
 import { inspectAttr } from "kimi-plugin-inspect-react";
 
 export default defineConfig({
-  base: "/Landing-Pages/",
+  base: '/dental-clinic-landing/',
   plugins: [inspectAttr(), react()],
   server: {
     port: 3000,
