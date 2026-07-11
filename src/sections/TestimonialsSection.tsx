@@ -7,19 +7,19 @@ const testimonials = [
     quote: 'The most comfortable dental experience I\'ve ever had. Dr. Chen explained every step, and the results exceeded my expectations.',
     name: 'Emily R.',
     role: 'Marketing Director',
-    image: '/images/testimonial-1.jpg',
+    image: `${import.meta.env.BASE_URL}images/testimonial-1.jpg`,
   },
   {
     quote: 'I used to dread dentist appointments. Zenith changed that completely — the atmosphere is calming, and the team is incredibly gentle.',
     name: 'Marcus T.',
     role: 'Software Engineer',
-    image: '/images/testimonial-2.jpg',
+    image: `${import.meta.env.BASE_URL}images/testimonial-2.jpg`,
   },
   {
     quote: 'My smile transformation was life-changing. The attention to detail and follow-up care made all the difference.',
     name: 'Priya S.',
     role: 'Entrepreneur',
-    image: '/images/testimonial-3.jpg',
+    image: `${import.meta.env.BASE_URL}images/testimonial-3.jpg`,
   },
 ];
 

@@ -106,7 +106,7 @@ export function AboutSection() {
             className={reduced ? '' : 'opacity-0'}
           >
             <img
-              src="/images/clinic-interior.jpg"
+              src={`${import.meta.env.BASE_URL}images/clinic-interior.jpg`}
               alt="Modern dental clinic interior with warm wood tones and natural light"
               className="w-full rounded-2xl shadow-[0_20px_60px_rgba(26,26,26,0.08)] aspect-[4/5] object-cover"
               loading="lazy"
